@@ -1,0 +1,19 @@
+#BlueJ class context
+comment0.target=VentaDelDia
+comment0.text=\r\n\ Representa\ el\ registro\ de\ las\ ventas\ realizadas\ durante\ el\ dia.\ \r\n\ \r\n\ @author\ Marian\ Aguero\ Quiros\ \ \r\n\ @version\ 1.0\r\n
+comment1.params=
+comment1.target=VentaDelDia()
+comment1.text=\r\nConstructor\ de\ la\ clase.\r\n
+comment2.params=boleto
+comment2.target=void\ registrarVentaBoleto(BoletoMuseo)
+comment2.text=\r\nRegistra\ un\ boleto\ en\ la\ lista\ de\ ventas\ del\ d\u00EDa.\r\n\r\n@param\ boleto\ boleto\ a\ registrar\ en\ la\ venta\r\n
+comment3.params=
+comment3.target=double\ calcularTotalVentaDelDia()
+comment3.text=\r\nCalcula\ el\ total\ de\ dinero\ generado\ por\ las\ ventas\ del\ d\u00EDa.\r\n\r\n@return\ total\ de\ ventas\ realizadas\ durante\ el\ dia\ \r\n
+comment4.params=
+comment4.target=java.lang.String\ establecerFechaDeLaVenta()
+comment4.text=\r\nGenera\ la\ fecha\ de\ la\ venta\ en\ el\ formato\ establecido.\r\n\r\n@return\ fecha\ en\ la\ que\ es\ realizada\ la\ venta\ \r\n
+comment5.params=
+comment5.target=java.lang.String\ toString()
+comment5.text=\r\nDevuelve\ una\ representaci\u00F3n\ en\ texto\ de\ la\ venta\ del\ d\u00EDa\r\n\r\n@return\ cadena\ que\ indica\ la\ cantidad\ de\ boletos\ vendidos,\ su\ detalle\ y\ el\ total\ de\ los\ mismos\r\n
+numComments=6

@@ -1,0 +1,22 @@
+#BlueJ class context
+comment0.target=BoletoMuseo
+comment0.text=\r\n\ Representa\ cada\ boleto\ emitido\ por\ el\ museo.\ \r\n\ \r\n\ @author\ Marian\ Aguero\ Quiros\ \ \r\n\ @version\ 1.0\r\n
+comment1.params=precio
+comment1.target=BoletoMuseo(double)
+comment1.text=\r\n\ Constructor\ de\ la\ clase.\r\n\ \r\n@param\ precio\ precio\ del\ boleto\ que\ sera\ emitido\r\n
+comment2.params=
+comment2.target=java.lang.String\ establecerFechaEmisionBoleto()
+comment2.text=\r\n\ Genera\ la\ fecha\ de\ emisi\u00F3n\ del\ boleto\ en\ el\ formato\ especificado.\r\n\ \r\n@return\ fecha\ actual\ en\ la\ que\ es\ emitido\ el\ boleto\r\n
+comment3.params=
+comment3.target=int\ getContador()
+comment3.text=\r\nObtiene\ la\ cantidad\ de\ boletos\ emitidos.\r\n\r\n@return\ contador\ que\ registra\ la\ cantidad\ de\ boletos\ emitidos\r\n
+comment4.params=
+comment4.target=int\ getNumeroBoleto()
+comment4.text=\r\nObtiene\ el\ n\u00FAmero\ asignado\ al\ boleto.\r\n\r\n@return\ numero\ asignado\ al\ boleto\ emitido\r\n
+comment5.params=
+comment5.target=double\ getPrecio()
+comment5.text=\r\nObtiene\ el\ precio\ del\ boleto.\r\n\r\n@return\ precio\ del\ boleto\ emitido\r\n
+comment6.params=
+comment6.target=java.lang.String\ toString()
+comment6.text=\r\nDevuelve\ una\ representaci\u00F3n\ en\ texto\ del\ boleto.\r\n\r\n@return\ cadena\ que\ indica\ el\ numero,\ precio\ y\ fecha\ de\ emision\ del\ boleto\ emitido\r\n
+numComments=7
